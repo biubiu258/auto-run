@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+SQLAlchemy
+apscheduler
+python-multipart
+pydantic
+pydantic-settings
+aiofiles
+requests
